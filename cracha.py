@@ -41,6 +41,6 @@ elif linguagem.lower()=='swift':
 elif linguagem.lower()=='typescript':
     print('🔷')
 elif linguagem.lower()=='html':
-    print('Você gosta de front-end e não é um programadoer de verdade! 😎')
+    print('Você gosta de front-end e não é um programador de verdade! 😎')
 print()
 print('--------------------------------------------------')

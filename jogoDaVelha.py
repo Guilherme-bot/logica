@@ -84,3 +84,4 @@ while True:
     exibeTabuleiro()
     if temGanhador() or temEmpate():
         break
+    

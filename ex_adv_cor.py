@@ -1,0 +1,25 @@
+import os
+
+os.system('cls')
+
+print('-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*')
+print('Bem-vindos ao nosso Jogo de Advinhação!')
+print('-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*-*')
+
+print()
+print()
+print('🪄 Vamos começar! 🪄')
+print('Pense em uma das cores abaixo e aperte ENTER quando estiver pronto!')
+print("🔴 Vermelho")
+print("🔵 Azul")
+print("🟢 Verde")
+print("🟡 Amarelo")
+input()
+print('Estou consultando meu catálogo, aperde ENTER mais uma vez para ver se consigo adivinhar a cor que você pensou!')
+input()
+print()
+print('A cor que você pensou foi... ')
+print('...')
+print('...')
+print('...')
+print('Transparente 🌈 😂')
